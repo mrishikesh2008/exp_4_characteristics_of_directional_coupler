@@ -67,6 +67,7 @@ Isolation (dB) = P1-P4
 Directivity (dB) = P3-P4
 
 ---
+<img width="1894" height="3326" alt="image" src="https://github.com/user-attachments/assets/a2410b79-0160-43ee-a673-af492e7c8f1b" />
 
 ## Observation
 
